@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://drive.google.com/uc?export=view&id=1CxoiVVTPnwcUn2DvWvk5ChqatD8RBCdx" width="180" alt="CodeClass Academy Logo">
+<img src="https://drive.google.com/uc?export=view&id=1CxoiVVTPnwcUn2DvWvk5ChqatD8RBCdx" width="400" alt="CodeClass Academy Logo">
 
 # CodeClass Academy
 
