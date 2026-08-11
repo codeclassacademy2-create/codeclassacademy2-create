@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/logo.png" width="180" alt="CodeClass Academy Logo">
+<img src="https://drive.google.com/uc?export=view&id=1CxoiVVTPnwcUn2DvWvk5ChqatD8RBCdx" width="180" alt="CodeClass Academy Logo">
 
 # CodeClass Academy
 
@@ -50,7 +50,7 @@ Instead of simply memorizing syntax or following tutorials, learners are encoura
 
 ## 🛠️ What You'll Find Here
 
-This GitHub profile is a collection of projects and resources created as part of the CodeClass learning ecosystem.
+This GitHub profile is a collection of projects and resources created as part of the **CodeClass learning ecosystem**.
 
 You'll find:
 
